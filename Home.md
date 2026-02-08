@@ -7,5 +7,5 @@ My motivation here is great tasting coffee. The machine does this well. Once you
 Anything that I have done, I have done in a non-destructive way - so all the changes can be undone and the machine returned to "factory settings".
 
 Side Projects:
-[[OPV Tweaking]]
+* [[OPV Tweaking]]
 
