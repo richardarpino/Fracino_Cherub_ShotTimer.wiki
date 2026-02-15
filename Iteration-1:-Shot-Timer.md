@@ -35,6 +35,9 @@
 
 Your optocoupler will need a home. I 3d printed one with a parametric builder, allowing me to create one the size I wanted (59mm Wide, 99mm Long, 32mm Deep). If you are printing one bear in mind that if you are housing inside the case it does get hot so check the service temps of anything you put in it and print it in something that won't deform. I used ABS which is holding up nicely.
 
+![Freshly minted ABS Case - see links above](https://github.com/user-attachments/assets/18797c90-814d-465d-9015-30131224628d)
+
+
 I attached mine above the CIGAR control unit using an exist screw on the water tank assembly. (Picture to come)
 
 I printed my case with holes - 2 on the bottom, one on the left (facing the front of the machine). I found I could get 2 of the 18 AWG Tri-rated cables through a 6mm hole with a grommet having a 4mm hole.
