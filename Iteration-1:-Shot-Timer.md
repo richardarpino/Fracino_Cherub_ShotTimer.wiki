@@ -16,6 +16,7 @@
 
 ## Materials Required
 * [Tri-rated Panel & Conduit Cable 1mm² 18AWG](https://www.ebay.co.uk/itm/326367260647)
+* [Silicone 22 AWG Cable - you will need various colours](https://www.amazon.co.uk/gp/aw/d/B07G744V5Z/)
 * [6.3MM Piggyback Spade Connectors 3 Way Adapter Dual Male to Single Female Crimp](https://www.ebay.co.uk/itm/317462661535)
 * [240V 220V AC Mains Sensor optocoupler](https://www.ebay.co.uk/itm/272619019157)
 * [Heat Shrink Tubing - in a range of sizes](https://www.ebay.co.uk/itm/187557502682)
