@@ -4,23 +4,23 @@
 **Things I wanted to learn:** The electrical circuits of the Cherub and some basic control code in C++ on a ESP32 microcontroller
 
 ## Tools Required
-* [0.25-1.5mm² Ratchet Crimper Plier Crimping Tool] (https://www.ebay.co.uk/itm/285847851734)
+* [0.25-1.5mm² Ratchet Crimper Plier Crimping Tool](https://www.ebay.co.uk/itm/285847851734)
 * Long Nose Pliers
 * Wire Strippers
 * 3D Printer and ABS, TPU Filament (Optional)
-** [Parametric Junction Box Builer] (https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
-** [Parametric Grommet Generator] (https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
+** [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
+** [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
 
 ## Materials Required
-* [Tri-rated Panel & Conduit Cable 1mm² 18AWG] (https://www.ebay.co.uk/itm/326367260647)
-* [6.3MM Piggyback Spade Connectors 3 Way Adapter Dual Male to Single Female Crimp] (https://www.ebay.co.uk/itm/317462661535)
-* [240V 220V AC Mains Sensor optocoupler] (https://www.ebay.co.uk/itm/272619019157)
-* [Heat Shrink Tubing - in a range of sizes] (https://www.ebay.co.uk/itm/187557502682)
-* [6.3mm Spade Connectors for AWG 18-13] (https://www.amazon.co.uk/Satisby-6-3mm-Spade-Connectors-Conductive/dp/B0CXDKD5Y6/ref)
-* Electrical Conduit Box that is OK for 40 deg C environments (Optional - if you don't have a 3d Printer and ABS)
-* 6mm Rubber Grommets (Optional - if you don't have a 3d Printer and TPU)
+* [Tri-rated Panel & Conduit Cable 1mm² 18AWG](https://www.ebay.co.uk/itm/326367260647)
+* [6.3MM Piggyback Spade Connectors 3 Way Adapter Dual Male to Single Female Crimp](https://www.ebay.co.uk/itm/317462661535)
+* [240V 220V AC Mains Sensor optocoupler](https://www.ebay.co.uk/itm/272619019157)
+* [Heat Shrink Tubing - in a range of sizes](https://www.ebay.co.uk/itm/187557502682)
+* [6.3mm Spade Connectors for AWG 18-13](https://www.amazon.co.uk/Satisby-6-3mm-Spade-Connectors-Conductive/dp/B0CXDKD5Y6/ref)
+* Electrical Conduit Box that is OK for 40 deg C environments (Optional - if you don't have a 3d Printer and ABS then you will need to buy one)
+* 6mm Rubber Grommets (Optional - if you don't have a 3d Printer and TPU then you will need to buy some)
 * "Super" Instant Adhesive
-* [ESP32 Microcontroller with built-in Display] (https://www.aliexpress.com/item/1005005970553639.html)
+* [ESP32 Microcontroller with built-in Display](https://www.aliexpress.com/item/1005005970553639.html)
 * Case for chosen microcontroller - T-Display compatible/clones have plenty of 3d printable cases on MakerWorld or Thingverse
 * Dinky 10cm Cable Ties
  
