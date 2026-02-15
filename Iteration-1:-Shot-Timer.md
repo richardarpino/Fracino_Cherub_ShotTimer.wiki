@@ -8,7 +8,6 @@
 * Long Nose Pliers
 * Wire Strippers
 * Multimeter with Continuity Test option
-
 * 3D Printer and ABS, TPU Filament (Optional)
 * [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
 * [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
