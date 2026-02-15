@@ -10,7 +10,7 @@
 * 3D Printer and ABS, TPU Filament (Optional)
 * [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
 * [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
-* Multimeter with Continuity Test option - you could work it out without this (or blindly follow these instructions) but it's a useful skill to have if you are getting to know something you didn't make
+* Multimeter with Continuity Test option
 
 ## Materials Required
 * [Tri-rated Panel & Conduit Cable 1mm² 18AWG](https://www.ebay.co.uk/itm/326367260647)
@@ -25,6 +25,12 @@
 * Case for chosen microcontroller - T-Display compatible/clones have plenty of 3d printable cases on MakerWorld or Thingverse
 * Dinky 10cm Cable Ties
  
+## Skills Required
+* Creating a new Spade Connector using a Ratchet Crimp tool
+* Using a multimeter to understand the circuits you are interested in, using continuity tests
+* Using VS Code or similar to flash a microcontroller
+* Using a 3d Printer (Optional - you can buy a lot of the things I printed, it's just more annoying)
+
 # Step 1: Fitting Case
 
 Your optocoupler will need a home. I 3d printed one with a parametric builder, allowing me to create one the size I wanted (59mm Wide, 99mm Long, 32mm Deep). If you are printing one bear in mind that if you are housing inside the case it does get hot so check the service temps of anything you put in it and print it in something that won't deform. I used ABS which is holding up nicely.
