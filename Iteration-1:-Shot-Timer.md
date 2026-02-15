@@ -7,10 +7,12 @@
 * [0.25-1.5mm² Ratchet Crimper Plier Crimping Tool](https://www.ebay.co.uk/itm/285847851734)
 * Long Nose Pliers
 * Wire Strippers
+* Multimeter with Continuity Test option
+
 * 3D Printer and ABS, TPU Filament (Optional)
 * [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
 * [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
-* Multimeter with Continuity Test option
+* [TTGO T-Display Case](https://makerworld.com/en/models/1388397-ttgo-t-display-enclosure)
 
 ## Materials Required
 * [Tri-rated Panel & Conduit Cable 1mm² 18AWG](https://www.ebay.co.uk/itm/326367260647)
@@ -54,11 +56,21 @@ There is already a tee there (one for the pump, one for the brew solenoid) but u
 
 # Step 3: Cabling to Optocoupler and Testing
 
-(To Do)
+Once you get the Pump trigger tables from step two to the box, you can strip the ends and clamp these into the input junction of the Optocoupler.
+
+![Optocoupler Board to isolate the high voltage pump world from the low voltage microcontroller world](https://github.com/user-attachments/assets/82c11532-ce53-494e-a11f-e1cf1e3b7743)
+
+The optocoupler will turn the high voltage signal from the pump circuit into a sort of clean DC signal we can read on one of the pins on the microcontroller. As the optocoupler basically clips the positive part of the AC oscillation, although you can't see it the optocoupler is being switched off and on at 50Hz. We will need to 'debounce' that signal in some code to make a dependable trigger for the code we intend to run when the circuit is on.
+
+Once you have connected the cable, you can power on and flick the pump switch. Most Optocoupler boards have an LED to indicate a trigger signal is being sent. At this point you can close up the box and put the case back on - I can't be missing a coffee each day so I did this a lot!
 
 # Step 4: Printing ESP32 Case and Mounting it
 
-(To Do)
+My ESP32 board is a cheap knock off of a LILYGO T-Display. It has a tiny screen and 2 in built switches. It happens to be the same size as a T-Display and there are plenty of cases to look at. I tried to find one that had a back that would be easy to get some cables in and where there would be some space inside so things didn't get difficult when I added cables to the board.
+
+My machine is "Willy Wonka" purple so metallic PLA is the only way to go here. The back was black ABS as the front of the machine does get quite warm. I stuck magents to the back so it would stick to the case of the machine.
+
+![Printing the TTGO Display Case](https://github.com/user-attachments/assets/e7746e36-7908-474f-b6ab-92f9968b2108)
 
 # Step 5: Soldering Control Cables to ESP32
 
