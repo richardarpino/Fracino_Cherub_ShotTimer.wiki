@@ -42,9 +42,15 @@ I attached mine above the CIGAR control unit using an exist screw on the water t
 
 I printed my case with holes - 2 on the bottom, one on the left (facing the front of the machine). I found I could get 2 of the 18 AWG Tri-rated cables through a 6mm hole with a grommet having a 4mm hole.
 
-# Step 2: Tapping Brew Solenoid
+# Step 2: Tapping Pump Switch
 
-(To Do)
+You obviously know which one of the switches is the pump switch. You are interested in where the cables going into this come from and go. If you have tinkered with this stuff before, it might be obvious just looking at it! For the rest of us, we can use a multimeter to find out.
+
+![Back of the Brew Pump Switch](https://github.com/user-attachments/assets/bd12d4a3-5ae8-4211-9647-ad88ed2ecb63)
+
+With the machine off and unplugged, put the multimeter into Continuity test mode and use it to find which of the attached cables ends up at the pump terminals. I'm not going to try to teach that here - AI and Google are your friend. TL;DR version - the second row, left and right go to both the brew solenoid and the pump. So the solenoid closes the group head outlet and pump shoves water into the group head. 
+
+There is already a tee there (one for the pump, one for the brew solenoid) but using the piggy back spade connectors, it's pretty easy to add a third. You will need to run 2 of the Tri-rated cables around to your box, fixing with cable ties against the existing loom that ends up back at the CIGAR unit. (Picture to come)
 
 # Step 3: Cabling to Optocoupler and Testing
 
