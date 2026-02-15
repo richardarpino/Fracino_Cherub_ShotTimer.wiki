@@ -8,8 +8,8 @@
 * Long Nose Pliers
 * Wire Strippers
 * 3D Printer and ABS, TPU Filament (Optional)
-** [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
-** [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
+* [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
+* [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
 
 ## Materials Required
 * [Tri-rated Panel & Conduit Cable 1mm² 18AWG](https://www.ebay.co.uk/itm/326367260647)
@@ -17,7 +17,7 @@
 * [240V 220V AC Mains Sensor optocoupler](https://www.ebay.co.uk/itm/272619019157)
 * [Heat Shrink Tubing - in a range of sizes](https://www.ebay.co.uk/itm/187557502682)
 * [6.3mm Spade Connectors for AWG 18-13](https://www.amazon.co.uk/Satisby-6-3mm-Spade-Connectors-Conductive/dp/B0CXDKD5Y6/ref)
-* Electrical Conduit Box that is OK for 40 deg C environments (Optional - if you don't have a 3d Printer and ABS then you will need to buy one)
+* Electrical Conduit Box that is good for 40 deg C environments (Optional - if you don't have a 3d Printer and ABS then you will need to buy one)
 * 6mm Rubber Grommets (Optional - if you don't have a 3d Printer and TPU then you will need to buy some)
 * "Super" Instant Adhesive
 * [ESP32 Microcontroller with built-in Display](https://www.aliexpress.com/item/1005005970553639.html)
