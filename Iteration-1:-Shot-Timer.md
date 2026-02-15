@@ -10,6 +10,7 @@
 * 3D Printer and ABS, TPU Filament (Optional)
 * [Parametric Junction Box Builer](https://makerworld.com/en/models/1817703-smart-parametric-enclosure-junction-box-builder)
 * [Parametric Grommet Generator](https://makerworld.com/en/models/1657835-parametric-grommet-generator) - this particular one came up small on smaller grommets so you will need to tinker a bit
+* Multimeter with Continuity Test option - you could work it out without this (or blindly follow these instructions) but it's a useful skill to have if you are getting to know something you didn't make
 
 ## Materials Required
 * [Tri-rated Panel & Conduit Cable 1mm² 18AWG](https://www.ebay.co.uk/itm/326367260647)
