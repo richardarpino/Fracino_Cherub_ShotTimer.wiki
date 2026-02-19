@@ -1,4 +1,3 @@
-# Cherub Power Circuits
 In the "getting to know your Cherub" corner of the wiki, here are the circuits I have found on my adventure.
 
 ## Main Power Circuit
