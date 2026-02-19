@@ -72,9 +72,22 @@ My machine is "Willy Wonka" purple so metallic PLA is the only way to go here. T
 
 ![Printing the TTGO Display Case](https://github.com/user-attachments/assets/e7746e36-7908-474f-b6ab-92f9968b2108)
 
-# Step 5: Soldering Control Cables to ESP32
 
-(To Do)
+# Step 5: Flash ESP32 with the code from this project
 
+Once you have a build on the board, you can configure OTA updates and that makes everything easier. Doing this before you solder the board is definitely helpful. Which is not what I did.
 
+# Step 6: Soldering Control Cables to ESP32
 
+I am not good at soldering. The board is tiny, the holes even smaller, the cables filaments are really fine and hard to see. The general guidance is to tin everything, flux like mad and then hopefully solder will flow nicely. I found there was so little space between the terminals and terminal holes that tinning was not an option. So I doubled down on the flux and found that if the cable entered from the back i could get a reasonable joint on the front. I had some stiff arm clips which worked well for holding everything - one on the board and one holding the cable in place. I used a tiny paint brush to add the flux and really, really whacked up the temp so I could get a good flow quickly.
+
+![Soldering control and power to the board](https://github.com/user-attachments/assets/b1c990ad-cf40-4fc8-bcd2-7bdcbc012372)
+
+By the end I was getting nice and bright solder joints which felt mechanically strong. Top Tip: Make sure you push the cables through the back FIRST! I forgot several times and had had trouble running the cable out of the hole at the back of brew solenoid (so I didn't have to create a new one) meaning I had to unsolder and redo it.
+
+For this iteration, I powered via an "umbilical cord" with a USB-C cable and power adapter. This turned out to be handy for flashing the board and tweaking the code as I could power the board without powering the machine. I ran the board like this for a week or so while I got the code to a stable state.
+
+At this stage, the project looked like this - only showing the timer and a lot of coffee stains (hey, it's a hard working machine and shiny steel is way too much effort to clean everyday!):
+
+![Shot Timer in place and working with umbilical cord for power](https://github.com/user-attachments/assets/b2c3c54c-73da-47a1-ba44-0f7e90f1d904)
+ 
