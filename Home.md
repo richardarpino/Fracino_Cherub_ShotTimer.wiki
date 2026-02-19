@@ -8,6 +8,10 @@ Anything that I have done, I have done in a non-destructive way - so all the cha
 
 [[Iteration 1: Shot Timer]]
 
+Inside the Cherub
+* [[Cherub Circuits]]
+
 Side Projects:
 * [[OPV Tweaking]]
+
 
