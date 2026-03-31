@@ -40,6 +40,6 @@ In this project all the Cherub threads have been BSPP. As it is difficult to mat
 
 The thread lock of choice is Locktite 477 - unreasonably expensive but deals with high service temps. I found a nice man on eBay who sold me a tiny tube of it for a couple of GBPs.
 
-**Identifying Threads**
+## Identifying Threads
 
 The easiest way, by far is to 3d print a thread gauge tester, like [this one](https://makerworld.com/en/models/706317-pipe-thread-gauge-tester). You can find these in the different standards allowing you to see which one fits to discover it's size.
