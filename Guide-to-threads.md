@@ -1,6 +1,6 @@
 # Loosing the thread
 
-During this project I did jump down this rabbit hole. In a way I had to, as I needed to buy things that would join together but in the end. Hopefully this will save you some time.
+During this project I did jump down this rabbit hole. In a way I had to, as I needed to buy things that would join together! Hopefully this will save you some time.
 
 ## Seal Types
 
