@@ -1,8 +1,8 @@
-# SKill: Making Spade Connectors
+# Skill: Making Spade Connectors
 
 Being able to make these is a requirement for adding power or tapping the pump switch in this project. Spade connector are used on all pretty much every connection in the machine.
 
-## Tools
+**Tools**
 * [6.3mm Female and Male Spade Terminals](https://www.amazon.co.uk/dp/B0CXDKD5Y6)
 * [0.25-1.5mm² Ratchet Crimper Plier Crimping Tool](https://www.ebay.co.uk/itm/285847851734)
 * Pliers
@@ -50,9 +50,9 @@ Pull the sheath over the connector. If you do this aggressively you will pull th
 
 ![Sheath over the connector](https://github.com/user-attachments/assets/17d1604d-6bd5-4d17-8d66-f4d9b1f58386)
 
-**Step 6 - Shrink heatshrink (optional)**
+**Step 6 - Shrink heatshrink **
 
-As my sheaths were cheap, I added some heat shrink too. 
+As my sheaths were cheap, I added some heat shrink too to the female connectors. On the male version of the connector, this is advisable just over the crimp with a thinner heat shrink.
 
 ![Heat Shrink on shrunk](https://github.com/user-attachments/assets/82951b9f-e73c-4c76-acf8-e41bfc773181)
 ![Heat Shrink... er, shrunk](https://github.com/user-attachments/assets/619d3407-7ec9-40fd-8f85-0cc9a96184c1)
