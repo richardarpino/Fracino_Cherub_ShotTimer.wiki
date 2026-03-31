@@ -14,4 +14,6 @@ Inside the Cherub
 Side Projects:
 * [[OPV Tweaking]]
 
+Skills
+* [[Guide to Making Spades]]
 
