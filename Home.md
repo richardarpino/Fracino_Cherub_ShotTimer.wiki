@@ -6,8 +6,9 @@ My motivation here is great tasting coffee. The machine does this well. Once you
 
 Anything that I have done, I have done in a non-destructive way - so all the changes can be undone and the machine returned to "factory settings".
 
-[[Iteration 1: Shot Timer]]
-[[Iteration 2: Pressure Sensor]]
+I have done this in a series of iterations. Each one is some software and hardware and tweaking:
+* [[Iteration 1: Shot Timer]]
+* [[Iteration 2: Pressure Sensor]]
 
 Inside the Cherub
 * [[Cherub Circuits]]
