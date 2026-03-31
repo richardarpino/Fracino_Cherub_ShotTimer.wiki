@@ -2,21 +2,27 @@
 
 During this project I did jump down this rabbit hole. In a way I had to, as I needed to buy things that would join together but in the end, I also found a way of avoiding this.
 
-What seems obvious (but I didn't know)
+## Seal Types
 
 If you have something inside a threaded pipe and you want to connect something else so that something doesn't escape there are a couple ways threaded connectors ensure this happens.
 
 **Olives**
+
 This is a semi-circular ring that gets compressed onto a pipe with a nut behind it and a thread on the other side. A lot of the pipes in the Cherub use this. The seal is made between the olive and the thread, which has a shallow bevel to it. The nut pushes the nut against the bevel to achieve a seal and the olive is compressed onto the pipe. In a DIY store these are called Compression Fittings and work the same way. Once the olive is compressed onto the pipe it is not coming off, which also means the nut behind the olive is not either.
 
 **O-Ring**
+
 When the depth of the thread and socket are matched and there is a seat, you can use a o-ring to seal. The threads maintain a mechanical force to allow the o-ring to seal the joint.
 
 **Taper**
+
 Some threads are tapered so as they screw in they tighten against each other. This is called thread deformation - it is a seal from metal-to-metal contact of the threads. Often used in conjunction with PTFE tape to create a better seal.
 
 **Thread Lock**
+
 Thread Lock is a liquid which goes on the thread a sets solid, creating a seal between the threads.
+
+## Acronyms
 
 When buying threaded things there are a LOT of different acronyms, I am going to attempt to make it simple:
 
