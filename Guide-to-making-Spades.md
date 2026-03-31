@@ -27,7 +27,7 @@ Strip a section of cable, about 5-8mm seems to be right. Get your uncrimped conn
 
 **Step 3 - Start the crimp**
 
-Counter intuitively, you start the crimp without the cable. Getting the spade in just the right place is sometimes tricky. You want the sides to crimp evenly so they both meet each other. If this happens unevenly the crimp wont work and you end up with mangled metal.
+Counter intuitively, you start the crimp without the cable. Getting the spade in just the right place is sometimes tricky. You want the sides to crimp evenly so they both meet each other. If this happens unevenly the crimp wont work and you end up with mangled metal. I found that because the jaws of the crimp come in at an angle, I had to adjust the connector to be slightly off centre to compensate. Definitely a knack to it, giving it a gentle twist as you start to close the jaws also does the trick.
 
 ![Getting things lined up...](https://github.com/user-attachments/assets/4fce3dbd-757b-4034-a421-e6e26110d6ab)
 ![Should look like this before you put in the cable](https://github.com/user-attachments/assets/09b1ee24-207c-4c71-bfc2-0942c5e1a4ec)
