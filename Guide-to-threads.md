@@ -34,7 +34,7 @@ NPT and BSPT are NOT compatible. Although both tapered the different standards u
 
 Can you convert between these different types: Yes
 
-(BUT it does mean some mental hijinks)
+(BUT it does mean some mental hijinks when trying to find the magic combination of form, material, standard and size)
 
 In this project all the Cherub threads have been BSPP. As it is difficult to match the depth and ensure a seat, I have used a Thread Lock. 
 
