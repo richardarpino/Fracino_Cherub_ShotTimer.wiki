@@ -26,9 +26,9 @@ Thread Lock is a liquid which goes on the thread a sets solid, creating a seal b
 
 When buying threaded things there are a LOT of different acronyms, I am going to attempt to make it simple:
 
-NPT = Tapered Thread, American Standard
-BSPP = Straight Thread, UK Standard
-BSPT = Tapered Thread, UK Standard
+* NPT = Tapered Thread, American Standard
+* BSPP = Straight Thread, UK Standard
+* BSPT = Tapered Thread, UK Standard
 
 NPT and BSPT are NOT compatible. Although both tapered the different standards use a differing type of thread pitch and shape.
 
